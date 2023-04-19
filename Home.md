@@ -2,7 +2,7 @@
 
 Thanks for the purchase or interest towards the asset, your support is really well-appreciated.
 
-
+ 
 
 Suggested next step:
 
