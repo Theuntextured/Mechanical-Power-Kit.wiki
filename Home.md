@@ -4,6 +4,8 @@
 
 Thanks for the purchase or interest towards the asset, your support is really well-appreciated.
 
+[Trailer](https://youtu.be/tjVjWYA25_o)
+
 Suggested next step:
 
 [Setting up the Asset](https://github.com/Theuntextured/Mechanical-Power-Kit/wiki/1.-Setting-up-the-Asset)
