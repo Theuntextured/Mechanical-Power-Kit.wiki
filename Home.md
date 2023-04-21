@@ -6,6 +6,8 @@ Thanks for the purchase or interest towards the asset, your support is really we
 
 [Trailer](https://youtu.be/tjVjWYA25_o)
 
+[Marketplace Asset](https://www.unrealengine.com/marketplace/en-US/product/e3dfcf32d1a44adb94c8d8c4e7ff4ebe)
+
 Suggested next step:
 
 [Setting up the Asset](https://github.com/Theuntextured/Mechanical-Power-Kit/wiki/1.-Setting-up-the-Asset)
