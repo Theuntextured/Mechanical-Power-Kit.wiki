@@ -12,7 +12,3 @@ Suggested next step:
 
 [Setting up the Asset](https://github.com/Theuntextured/Mechanical-Power-Kit/wiki/1.-Setting-up-the-Asset)
 
-
-# WARNING
-
-If you can see this page, the asset is not out yet. It is being verified and processed by Epic Games. You should expect it very soon!
